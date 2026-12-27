@@ -1,0 +1,43 @@
+{
+  "topics": {
+    "PDAC": {
+      "query": "TITLE_ABS:(\"pancreatic ductal adenocarcinoma\" OR PDAC OR \"pancreatic cancer\")",
+      "match_terms": ["pancreatic ductal adenocarcinoma", "pdac", "pancreatic cancer"]
+    },
+    "CAFs / estroma": {
+      "query": "TITLE_ABS:(\"cancer-associated fibroblast\" OR \"cancer associated fibroblast\" OR \"pancreatic stellate cell\" OR myofibroblast) AND TITLE_ABS:(pancrea* OR PDAC)",
+      "match_terms": ["cancer-associated fibroblast", "cancer associated fibroblast", "pancreatic stellate cell", "myofibroblast"]
+    },
+    "Metabolismo": {
+      "query": "TITLE_ABS:(metabol* OR glycolysis OR glutamin* OR lipid* OR mitochondri*) AND TITLE_ABS:(pancrea* OR PDAC OR \"pancreatic cancer\")",
+      "match_terms": ["metabol", "glycolysis", "glutamin", "lipid", "mitochondri"]
+    },
+    "Páncreas y cáncer": {
+      "query": "TITLE_ABS:(pancrea*) AND TITLE_ABS:(cancer OR tumour OR tumor OR neoplasm OR adenocarcinoma OR carcinoma)",
+      "match_terms": ["pancrea", "cancer", "tumour", "tumor", "neoplasm", "adenocarcinoma", "carcinoma"]
+    },
+    "ECM / matriz extracelular": {
+      "query": "TITLE_ABS:(\"extracellular matrix\" OR matrisome OR collagen OR fibronectin OR laminin) AND TITLE_ABS:(pancrea* OR PDAC OR \"pancreatic cancer\")",
+      "match_terms": ["extracellular matrix", "matrisome", "collagen", "fibronectin", "laminin"]
+    }
+  },
+  "excluded_publication_types": [
+    "review", "systematic review", "meta-analysis", "editorial", "comment",
+    "letter", "news", "case reports", "published erratum", "expression of concern",
+    "retraction of publication", "retracted publication", "guideline"
+  ],
+  "excluded_title_phrases": [
+    "review", "meta-analysis", "editorial", "commentary", "perspective", "viewpoint",
+    "state-of-the-science", "state of the art", "overview", "classification",
+    "letter to the editor", "correction to:", "retracted"
+  ],
+  "pancreatic_cancer_anchors": [
+    "pancreatic ductal adenocarcinoma", "pancreatic adenocarcinoma", "pancreatic cancer",
+    "pancreatic carcinoma", "pancreatic neoplasm", "pancreatic tumor", "pancreatic tumour", "pdac"
+  ],
+  "review_abstract_phrases": [
+    "we conducted a literature search", "we performed a literature search", "this review",
+    "this article reviews", "this review aims", "we provide an overview", "we summarize the current",
+    "this article summarizes", "narrative review", "scoping review", "systematic review"
+  ]
+}

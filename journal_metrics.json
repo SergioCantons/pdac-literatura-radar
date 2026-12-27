@@ -1,0 +1,80 @@
+{
+  "jcr_release": 2026,
+  "jif_year": 2025,
+  "minimum_jif": 20.0,
+  "policy": "Fail closed: only journals listed here with a documented JIF for this JCR cycle qualify; unlisted or ambiguous title matches are excluded.",
+  "journals": [
+    {
+      "name": "Signal Transduction and Targeted Therapy",
+      "aliases": ["signal transduction and targeted therapy"],
+      "jif": 81.2,
+      "source": "https://www.nature.com/sigtrans/journal-information"
+    },
+    {
+      "name": "Cancer Research",
+      "aliases": ["cancer research"],
+      "jif": 22.6,
+      "source": "https://aacrjournals.org/pages/pages/impact-factor"
+    },
+    {
+      "name": "Cancer Discovery",
+      "aliases": ["cancer discovery"],
+      "jif": 29.5,
+      "source": "https://aacrjournals.org/pages/pages/impact-factor"
+    },
+    {
+      "name": "Nature Cancer",
+      "aliases": ["nature cancer"],
+      "jif": 28.0,
+      "source": "https://www.nature.com/natcancer/journal-impact"
+    },
+    {
+      "name": "Nature Cell Biology",
+      "aliases": ["nature cell biology"],
+      "jif": 22.7,
+      "source": "https://www.nature.com/ncb/journal-impact"
+    },
+    {
+      "name": "Nature Medicine",
+      "aliases": ["nature medicine"],
+      "jif": 52.3,
+      "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"
+    },
+    {
+      "name": "Nature",
+      "aliases": ["nature"],
+      "jif": 56.1,
+      "source": "https://www.nature.com/nature/journal-impact"
+    },
+    {
+      "name": "Cell",
+      "aliases": ["cell"],
+      "jif": 45.1,
+      "source": "https://www.cell.com/cell/home"
+    },
+    {
+      "name": "Cancer Cell",
+      "aliases": ["cancer cell"],
+      "jif": 56.1,
+      "source": "https://www.cell.com/cancer-cell/home"
+    },
+    {
+      "name": "Molecular Cancer",
+      "aliases": ["molecular cancer"],
+      "jif": 42.2,
+      "source": "https://www.referencecitationanalysis.com/InCiteJournalInfo?id=17401"
+    },
+    {
+      "name": "Journal of Clinical Oncology",
+      "aliases": ["journal of clinical oncology", "journal of clinical oncology : official journal of the american society of clinical oncology"],
+      "jif": 44.7,
+      "source": "https://ascopubs.org/jco/about"
+    },
+    {
+      "name": "The Lancet Oncology",
+      "aliases": ["the lancet oncology", "lancet oncology"],
+      "jif": 33.7,
+      "source": "https://info.thelancet.com/lanonc/request-access"
+    }
+  ]
+}
